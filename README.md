@@ -9,8 +9,8 @@ being lazy, at most 200 characters.
 
 `main.py` writes the line to `/output/entry.txt`:
 
-> My laundry chair holds 14 shirts, so I bought a second chair — not for
-> guests, just to give the first one a day off.
+> I took the lift down 1 floor to collect snacks from downstairs; 12 steps
+> would have counted as cardio.
 
 Run it with:
 
