@@ -1,17 +1,17 @@
-"""Write the lazy one-liner entry to /output/entry.txt."""
+"""Emit the V2 lazy one-liner for the make.fun entry."""
 
-import os
+from pathlib import Path
 
-LINE = (
-    "My laundry chair holds 14 shirts, so I bought a second chair — "
-    "not for guests, just to give the first one a day off."
+ENTRY = (
+    "I took the lift down 1 floor to collect snacks from downstairs; "
+    "12 steps would have counted as cardio."
 )
 
 
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(LINE)
+    target = Path("/output/entry.txt")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(ENTRY, encoding="utf-8")
 
 
 if __name__ == "__main__":
